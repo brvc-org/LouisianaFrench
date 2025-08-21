@@ -1,2 +1,1 @@
-# LouisianaFrench
-Louisiana French dApp
+# Louisiana French dApp
